@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Positions Demo</title>
+  <style>
+    body {
+      height: 2000px; /* to allow scrolling */
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      width: 150px;
+      height: 80px;
+      margin: 20px;
+      padding: 10px;
+      color: white;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    /* Different colors for each */
+    .static   { background: gray; }
+    .relative { background: blue; position: relative; top: 20px; left: 20px; }
+    .absolute { background: green; position: absolute; top: 50px; right: 50px; }
+    .fixed    { background: red; position: fixed; bottom: 20px; right: 20px; }
+    .sticky   { background: purple; position: sticky; top: 0; }
+
+    /* Container for absolute example */
+    .container {
+      position: relative; 
+      background: lightyellow;
+      height: 200px;
+      margin-bottom: 50px;
+      border: 2px dashed orange;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>CSS Position Examples</h2>
+
+  <div class="box static">Static (default)</div>
+  <div class="box relative">Relative (shifted)</div>
+
+  <div class="container">
+    Parent (relative) container
+    <div class="box absolute">Absolute (inside parent)</div>
+  </div>
+
+  <div class="box sticky">Sticky (sticks at top)</div>
+  
+  <p>Scroll down to see the sticky box in action and the fixed box at the bottom-right.</p>
+
+  <div class="box fixed">Fixed (bottom-right)</div>
+
+</body>
+</html>

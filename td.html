@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Sidebar Navbar -->
+<nav id="navbar">
+<header>Java & JavaScript Docs</header>
+<a href="#Introduction" class="nav-link">Introduction</a>
+<a href="#Java_Overview" class="nav-link">Java Overview</a>
+<a href="#Java_Syntax" class="nav-link">Java Syntax</a>
+<a href="#JavaScript_Overview" class="nav-link">JavaScript Overview</a>
+<a href="#JavaScript_Syntax" class="nav-link">JavaScript Syntax</a>
+</nav>
+
+
+<!-- Main Content -->
+<main id="main-doc">
+
+  <section class="main-section" id="Introduction">
+    <header>Introduction</header>
+    <p>Java and JavaScript are two different languages, despite having similar names.</p>
+    <p>Java is a compiled, statically typed language.</p>
+    <p>JavaScript is an interpreted, dynamically typed language.</p>
+    <p>This documentation highlights their key differences and uses.</p>
+  </section>
+
+
+  <section class="main-section" id="Java_Overview">
+    <header>Java Overview</header>
+    <p>Java was created by Sun Microsystems in the 1990s.</p>
+    <p>It is commonly used for Android apps, enterprise software, and backend systems.</p>
+    <ul>
+      <li>Object-Oriented</li>
+      <li>Platform Independent</li>
+      <li>Secure and Robust</li>
+    </ul>
+    <code>public class HelloWorld {}</code>
+  </section>
+
+
+  <section class="main-section" id="Java_Syntax">
+    <header>Java Syntax</header>
+    <p>Every Java program starts with a          <code>main</code> method.</p>
+    <p>Variables must be declared with types.</p>
+<pre><code>public static void main(String[] args) {
+System.out.println("Hello World");
+}</code></pre>
+    <ul>
+      <li>Uses curly braces for blocks</li>
+      <li>Strict type system</li>
+    </ul>
+  </section>
+
+
+  <section class="main-section" id="JavaScript_Overview">
+    <header>JavaScript Overview</header>
+    <p>JavaScript was created for web browsers to make pages interactive.</p>
+    <p>It is now also used on servers with Node.js.</p>
+    <p>It is flexible, lightweight, and widely supported.</p>
+    <code>console.log("Hello World");</code>
+    <ul>
+      <li>Dynamically typed</li>
+      <li>Prototype-based</li>
+      <li>Event-driven</li>
+    </ul>
+  </section>
+
+
+  <section class="main-section" id="JavaScript_Syntax">
+    <header>JavaScript Syntax</header>
+    <p>JavaScript syntax is simple and influenced by Java and C.</p>
+    <p>Functions can be declared in multiple ways.</p>
+    <pre><code>function greet(name) {
+return "Hello, " + name;
+}</code></pre>
+    <p>You can also use arrow functions:</p>
+    <pre><code>const greet = (name) => `Hello, ${name}`;</code></pre>
+    <ul>
+      <li>No type declarations</li>
+      <li>Flexible syntax</li>
+      <li>Async capabilities</li>
+    </ul>
+  </section>
+
+</main>
+</body>
+</html>
